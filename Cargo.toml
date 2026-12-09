@@ -40,6 +40,7 @@ emath034 = { version = "0.34", default-features = false, optional = true, packag
 emath035 = { version = "0.35", default-features = false, optional = true, package = "emath" }
 emath036 = { version = "0.36", default-features = false, optional = true, package = "emath" }
 emath037 = { version = "0.37", default-features = false, optional = true, package = "emath" }
+emath038 = { version = "0.38", default-features = false, optional = true, package = "emath" }
 
 epaint028 = { version = "0.28", default-features = false, optional = true, package = "epaint" }
 epaint029 = { version = "0.29", default-features = false, optional = true, package = "epaint" }
@@ -51,6 +52,7 @@ epaint034 = { version = "0.34", default-features = false, optional = true, packa
 epaint035 = { version = "0.35", default-features = false, optional = true, package = "epaint" }
 epaint036 = { version = "0.36", default-features = false, optional = true, package = "epaint" }
 epaint037 = { version = "0.37", default-features = false, optional = true, package = "epaint" }
+epaint038 = { version = "0.38", default-features = false, optional = true, package = "epaint" }
 
 [dev-dependencies]
 proptest = "=1.12.0"
@@ -89,7 +91,8 @@ emath034 = ["dep:emath034", "duplicate"]
 emath035 = ["dep:emath035", "duplicate"]
 emath036 = ["dep:emath036", "duplicate"]
 emath037 = ["dep:emath037", "duplicate"]
-emath = ["emath037"]
+emath038 = ["dep:emath038", "duplicate"]
+emath = ["emath038"]
 
 bezier-epaint028 = ["dep:epaint028", "emath028"]
 bezier-epaint029 = ["dep:epaint029", "emath029"]
@@ -101,7 +104,8 @@ bezier-epaint034 = ["dep:epaint034", "emath034"]
 bezier-epaint035 = ["dep:epaint035", "emath035"]
 bezier-epaint036 = ["dep:epaint036", "emath036"]
 bezier-epaint037 = ["dep:epaint037", "emath037"]
-bezier-epaint = ["bezier-epaint037"]
+bezier-epaint038 = ["dep:epaint038", "emath038"]
+bezier-epaint = ["bezier-epaint038"]
 
 [lints.rust]
 future_incompatible = "deny"

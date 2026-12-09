@@ -28,10 +28,10 @@ pub(crate) mod test {
         }
     }
 
-    #[cfg(feature = "emath037")]
+    #[cfg(feature = "emath038")]
     prop_compose! {
-        pub fn emath_vec2()(a in any::<f32>(), b in any::<f32>()) -> emath037::Vec2 {
-            emath037::vec2(a, b)
+        pub fn emath_vec2()(a in any::<f32>(), b in any::<f32>()) -> emath038::Vec2 {
+            emath038::vec2(a, b)
         }
     }
 

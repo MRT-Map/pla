@@ -18,6 +18,8 @@ mod emath035;
 mod emath036;
 #[cfg(feature = "emath037")]
 mod emath037;
+#[cfg(feature = "emath038")]
+mod emath038;
 #[cfg(feature = "bezier-epaint028")]
 mod epaint028;
 #[cfg(feature = "bezier-epaint029")]
@@ -38,6 +40,8 @@ mod epaint035;
 mod epaint036;
 #[cfg(feature = "bezier-epaint037")]
 mod epaint037;
+#[cfg(feature = "bezier-epaint038")]
+mod epaint038;
 
 use std::{
     error::Error,
